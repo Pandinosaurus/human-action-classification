@@ -1,0 +1,66 @@
+# --- Python -----------------------------------------------------------------
+__pycache__/
+*.py[codz]
+*$py.class
+*.so
+build/
+dist/
+wheels/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+
+# --- Tooling / caches -------------------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache/
+.ipynb_checkpoints/
+*.log
+
+# --- Environments -----------------------------------------------------------
+.env
+.envrc
+.venv/
+venv/
+env/
+
+# --- Editors / local tools --------------------------------------------------
+.vscode/
+.idea/
+.claude/
+.gradio/
+node_modules/
+.DS_Store
+
+# --- Model weights (publish to the Hugging Face Hub, not git) ---------------
+weights/*
+!weights/.gitkeep
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+
+# --- Datasets and experiment outputs (repo root only; src/hac/*/data is code) --
+/data/
+/datasets/
+/sample_videos_split1/
+/outputs/
+/output/
+/training_outputs/
+/eval_results/
+/eval_results_test/
+/batch_evaluation/
+/evaluation_results/
+/results/
+/runs/
+/logs/
+/checkpoints/
+/wandb/
